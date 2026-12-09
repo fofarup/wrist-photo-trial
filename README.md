@@ -16,3 +16,7 @@
 模型为 Google MediaPipe Hand Landmarker。
 模型来源 https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
 MediaPipe https://github.com/google-ai-edge/mediapipe
+
+## 演示视频
+
+[下载演示视频（MP4）](https://raw.githubusercontent.com/fofarup/wrist-photo-trial/main/demo/wrist-photo-demo.mp4)
